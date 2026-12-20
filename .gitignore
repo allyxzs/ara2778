@@ -1,0 +1,14 @@
+# ARA 2778 — Fauna Guide · Dogs (local-first)
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+*.log
+route-plan-export*.md
+observations-export*.json
+coverage/
+dist/
